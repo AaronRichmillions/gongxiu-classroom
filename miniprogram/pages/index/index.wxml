@@ -1,0 +1,26 @@
+<view class="page-wrap">
+  <view class="hero">
+    <view class="hero-title">学习课堂</view>
+    <view class="hero-sub">护老养家 · 家庭关系 · 生活常识</view>
+  </view>
+
+  <scroll-view class="cat-bar" scroll-x>
+    <view
+      wx:for="{{cats}}"
+      wx:key="*this"
+      class="cat {{activeCat === item ? 'on' : ''}}"
+      data-cat="{{item}}"
+      bindtap="onCat"
+    >{{item}}</view>
+  </scroll-view>
+
+  <view class="section-title">阅读</view>
+
+  <view wx:for="{{list}}" wx:key="id" class="card article">
+    <view class="article-cat">{{item.cat}}</view>
+    <view class="article-title">{{item.title}}</view>
+    <view class="article-desc">{{item.desc}}</view>
+  </view>
+
+  <view class="foot-note">内容仅供日常参考，不构成医疗或专业建议</view>
+</view>

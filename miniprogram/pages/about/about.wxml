@@ -1,0 +1,34 @@
+<view class="page-wrap">
+  <view class="hero">
+    <view class="hero-mark">学</view>
+    <view class="hero-title">关于我们</view>
+    <view class="hero-sub">护老养家 · 家庭关系 · 共学分享</view>
+  </view>
+
+  <view class="card">
+    <view class="block-title">我们是谁</view>
+    <view class="block-text">一个面向家庭成员的学习与分享空间，围绕长辈照护、家庭关系与生活常识，交流经验、互相支持。内容仅供日常参考。</view>
+  </view>
+
+  <view class="card">
+    <view class="block-title">联系我们</view>
+    <view class="block-text">如需咨询或加入学习交流，请通过团内联系方式与我们沟通。</view>
+    <view class="contact-row">
+      <text class="contact-label">联系微信</text>
+      <text class="contact-value" bindtap="copyContact">点击复制 ›</text>
+    </view>
+  </view>
+
+  <view class="section-title">线上课堂</view>
+
+  <view class="entry-card" bindtap="enterLive">
+    <view class="entry-icon">▶</view>
+    <view class="entry-body">
+      <view class="entry-title">进入直播间</view>
+      <view class="entry-desc">每两周一次的线上学习</view>
+    </view>
+    <view class="entry-arrow">›</view>
+  </view>
+
+  <view class="foot-note">直播由保利威提供，观看请在页面内操作</view>
+</view>

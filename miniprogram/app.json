@@ -1,0 +1,34 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/about/about",
+    "pages/live/live"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#8C6D4F",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "学习课堂",
+    "backgroundColor": "#F5EFE6",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": false
+  },
+  "tabBar": {
+    "color": "#9A8C7A",
+    "selectedColor": "#8C6D4F",
+    "backgroundColor": "#FFFDF8",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "学习"
+      },
+      {
+        "pagePath": "pages/about/about",
+        "text": "关于我们"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

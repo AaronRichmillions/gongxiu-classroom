@@ -1,0 +1,6 @@
+.empty {
+  padding: 80rpx 40rpx;
+  text-align: center;
+  color: #9A8C7A;
+  font-size: 28rpx;
+}

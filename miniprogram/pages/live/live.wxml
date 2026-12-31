@@ -1,0 +1,2 @@
+<web-view wx:if="{{watchUrl}}" src="{{watchUrl}}" binderror="onWebError"></web-view>
+<view wx:else class="empty">直播地址未配置</view>
